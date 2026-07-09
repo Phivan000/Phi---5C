@@ -28,8 +28,8 @@ from sklearn.model_selection import train_test_split
 # ============================================================
 st.set_page_config(
     layout="wide",
-    page_title="Dự báo tỉ lệ 36% - Mô hình 5C",
-    page_icon="Vương quốc",
+    page_title=" Mô hình 5C",
+    page_icon="☠️",
 )
 
 # ============================================================
